@@ -1,0 +1,14 @@
+{
+  "name": "aswajabooks-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pelayan MCP (Cloudflare Worker) untuk perpustakaan kitab www.aswajabooks.com",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
